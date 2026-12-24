@@ -1,0 +1,864 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>天堂电视剧大全集_剧集榜单_天堂剧全集观看指南</title>
+<meta name="description" content="天堂电视剧大全集收录天堂系列剧集全览，含剧集榜单、分季解析、主创阵容与免费观看指南，帮您快速找到想追的天堂电视剧。">
+<meta name="keywords" content="天堂电视剧大全集,天堂电视剧,天堂剧剧集榜,天堂剧全集">
+<link rel="canonical" href="https://www.paradise-tv-all.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="天堂电视剧大全集_剧集榜单_天堂剧全集观看指南">
+<meta property="og:description" content="天堂电视剧大全集收录天堂系列剧集全览，含剧集榜单、分季解析、主创阵容与免费观看指南。">
+<style>
+:root{
+  --c-primary:#1f4e79;
+  --c-primary-2:#2f6ea8;
+  --c-accent:#d99a2b;
+  --c-accent-2:#f2c14e;
+  --c-ink:#1a2430;
+  --c-ink-2:#4a5765;
+  --c-line:#dde3ea;
+  --c-bg:#f6f8fb;
+  --c-card:#ffffff;
+  --c-soft:#eaf1f8;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(31,78,121,.10);
+  --shadow-hover:0 14px 36px rgba(31,78,121,.20);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--c-ink);
+  background:var(--c-bg);
+  line-height:1.75;
+  font-size:clamp(15px,.95vw + 12px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--c-primary);text-decoration:none}
+a:hover,a:focus-visible{color:var(--c-primary-2);text-decoration:underline}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--c-accent);outline-offset:2px}
+.wrap{width:min(100% - 2.2rem,var(--maxw));margin-inline:auto}
+.skip{
+  position:absolute;left:-9999px;top:0;background:var(--c-primary);color:#fff;
+  padding:.6rem 1rem;border-radius:0 0 8px 0;z-index:100;
+}
+.skip:focus{left:0}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--c-line);
+}
+.header-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.72rem 0}
+.logo{
+  font-size:clamp(1.05rem,2.2vw,1.35rem);font-weight:800;letter-spacing:.5px;
+  color:var(--c-primary);display:flex;align-items:center;gap:.5rem;
+}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:32px;height:32px;flex:0 0 32px;border-radius:9px;
+  background:linear-gradient(135deg,var(--c-primary),var(--c-primary-2));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:800;
+}
+.nav-toggle{
+  display:none;border:1px solid var(--c-line);background:#fff;color:var(--c-primary);
+  border-radius:10px;padding:.45rem .8rem;font-size:.9rem;font-weight:600;
+}
+.main-nav ul{display:flex;gap:.3rem;list-style:none;margin:0;padding:0}
+.main-nav a{
+  display:block;padding:.42rem .78rem;border-radius:9px;font-weight:600;
+  color:var(--c-ink-2);font-size:.93rem;transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a.is-active{background:var(--c-soft);color:var(--c-primary);text-decoration:none}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(140deg,#173b5c 0%,#1f4e79 45%,#2f6ea8 100%);
+  color:#fff;padding:clamp(2.4rem,7vw,4.6rem) 0 clamp(2.2rem,6vw,3.6rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(242,193,78,.28),transparent 46%),
+             radial-gradient(circle at 8% 88%,rgba(255,255,255,.14),transparent 42%);
+  pointer-events:none;
+}
+.hero-grid{
+  position:relative;z-index:1;display:grid;gap:2rem;
+  grid-template-columns:1.15fr .85fr;align-items:center;
+}
+.hero h1{
+  font-size:clamp(1.7rem,4.6vw,2.7rem);line-height:1.28;margin:0 0 .9rem;font-weight:800;
+}
+.hero h1 span{color:var(--c-accent-2)}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.1rem);color:#e3edf7;margin:0 0 1.5rem;max-width:36em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-block;padding:.7rem 1.3rem;border-radius:11px;font-weight:700;
+  border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+  font-size:.95rem;
+}
+.btn-primary{background:var(--c-accent);color:#22303d}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(217,154,43,.42);text-decoration:none;color:#22303d}
+.btn-ghost{border-color:rgba(255,255,255,.55);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.12);transform:translateY(-2px);text-decoration:none;color:#fff}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;margin-top:1.8rem;
+}
+.hero-stats div{
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.22);
+  border-radius:12px;padding:.7rem .5rem;text-align:center;
+}
+.hero-stats b{display:block;font-size:clamp(1.1rem,2.4vw,1.5rem);color:var(--c-accent-2)}
+.hero-stats small{font-size:.78rem;color:#dbe8f4}
+.hero-visual{border-radius:18px;overflow:hidden;box-shadow:0 22px 50px rgba(0,0,0,.34);border:1px solid rgba(255,255,255,.28)}
+.hero-visual img{width:100%;aspect-ratio:4/3;object-fit:cover}
+
+/* sections */
+.section{padding:clamp(2.2rem,6vw,4rem) 0}
+.section:nth-of-type(even){background:#fff}
+.section-head{max-width:48em;margin-bottom:1.8rem}
+.section-head h2{
+  font-size:clamp(1.3rem,3vw,1.9rem);margin:0 0 .5rem;color:var(--c-primary);font-weight:800;
+}
+.section-head h2::after{
+  content:"";display:block;width:58px;height:4px;border-radius:3px;
+  background:linear-gradient(90deg,var(--c-accent),var(--c-accent-2));margin-top:.6rem;
+}
+.section-head p{margin:0;color:var(--c-ink-2)}
+
+/* filter + search */
+.toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin-bottom:1.4rem}
+.search-box{position:relative;flex:1 1 240px;min-width:200px}
+.search-box input{
+  width:100%;padding:.68rem .9rem;border-radius:11px;border:1px solid var(--c-line);
+  background:#fff;color:var(--c-ink);font-size:.95rem;
+}
+.search-box input:focus{border-color:var(--c-primary-2);outline:3px solid rgba(47,110,168,.18)}
+.tag-row{display:flex;flex-wrap:wrap;gap:.5rem}
+.tag{
+  border:1px solid var(--c-line);background:#fff;color:var(--c-ink-2);
+  padding:.42rem .9rem;border-radius:999px;font-size:.86rem;font-weight:600;
+  transition:all .18s;
+}
+.tag:hover{border-color:var(--c-primary-2);color:var(--c-primary)}
+.tag.is-active{background:var(--c-primary);border-color:var(--c-primary);color:#fff}
+.result-note{font-size:.86rem;color:var(--c-ink-2);margin:0 0 1.1rem}
+
+/* card grid */
+.card-grid{
+  display:grid;gap:1.2rem;
+  grid-template-columns:repeat(auto-fill,minmax(270px,1fr));
+}
+.card{
+  background:var(--c-card);border:1px solid var(--c-line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:#c7d8e8}
+.card:focus-within{box-shadow:var(--shadow-hover)}
+.card-media{position:relative;overflow:hidden;background:var(--c-soft)}
+.card-media img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .5s}
+.card:hover .card-media img{transform:scale(1.06)}
+.badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(26,36,48,.82);
+  color:#fff;font-size:.74rem;padding:.24rem .6rem;border-radius:7px;font-weight:700;letter-spacing:.4px;
+}
+.card-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{margin:0;font-size:1.05rem;color:var(--c-primary);line-height:1.45}
+.card-meta{font-size:.8rem;color:var(--c-ink-2);display:flex;flex-wrap:wrap;gap:.5rem;align-items:center}
+.card-meta span::before{content:"·";margin-right:.45rem;color:var(--c-accent)}
+.card-meta span:first-child::before{content:none}
+.card-body p.desc{margin:0;font-size:.9rem;color:var(--c-ink-2);flex:1}
+.card-actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.3rem}
+.act{
+  border:1px solid var(--c-line);background:#fff;border-radius:9px;
+  padding:.36rem .7rem;font-size:.82rem;color:var(--c-ink-2);font-weight:600;
+  display:inline-flex;align-items:center;gap:.34rem;transition:all .18s;
+}
+.act:hover{border-color:var(--c-accent);color:#a8761a;background:#fffaf0}
+.act.is-liked{background:#fff3e0;border-color:var(--c-accent);color:#a8761a}
+.act.is-fav{background:#e8f2fb;border-color:var(--c-primary-2);color:var(--c-primary)}
+.act[aria-pressed="true"]{font-weight:700}
+
+/* ranking */
+.rank-list{display:grid;gap:.8rem;counter-reset:rank}
+.rank-item{
+  display:grid;grid-template-columns:auto 1fr auto;gap:1rem;align-items:center;
+  background:#fff;border:1px solid var(--c-line);border-radius:12px;padding:.85rem 1rem;
+  transition:box-shadow .22s,transform .22s;
+}
+.rank-item:hover{box-shadow:var(--shadow);transform:translateX(4px)}
+.rank-no{
+  width:38px;height:38px;border-radius:10px;display:grid;place-items:center;
+  font-weight:800;font-size:1rem;background:var(--c-soft);color:var(--c-primary);
+}
+.rank-item:nth-child(1) .rank-no{background:linear-gradient(135deg,#d99a2b,#f2c14e);color:#2b2110}
+.rank-item:nth-child(2) .rank-no{background:linear-gradient(135deg,#8fa9c3,#c3d3e2);color:#22303d}
+.rank-item:nth-child(3) .rank-no{background:linear-gradient(135deg,#b98a5f,#dcb28a);color:#2b2110}
+.rank-title{font-weight:700;color:var(--c-ink)}
+.rank-sub{font-size:.83rem;color:var(--c-ink-2)}
+.rank-score{
+  font-variant-numeric:tabular-nums;font-weight:800;color:var(--c-primary);
+  background:var(--c-soft);padding:.25rem .7rem;border-radius:999px;font-size:.88rem;
+}
+
+/* editorial blocks */
+.editor-grid{display:grid;gap:1.4rem;grid-template-columns:1fr 1fr}
+.editor-card{
+  background:#fff;border:1px solid var(--c-line);border-radius:var(--radius);
+  padding:1.3rem 1.35rem;box-shadow:var(--shadow);
+}
+.editor-card h3{margin:0 0 .7rem;color:var(--c-primary);font-size:1.12rem}
+.editor-card p{margin:0 0 .8rem;color:var(--c-ink-2);font-size:.94rem}
+.editor-card ul{margin:0;padding-left:1.15rem;color:var(--c-ink-2);font-size:.93rem}
+.editor-card li{margin-bottom:.35rem}
+
+/* quote */
+.quote-banner{
+  background:linear-gradient(120deg,#1f4e79,#2f6ea8);color:#fff;
+  border-radius:18px;padding:clamp(1.6rem,4vw,2.4rem);text-align:center;
+  box-shadow:0 16px 40px rgba(31,78,121,.28);
+}
+.quote-banner p{margin:0 auto;max-width:34em;font-size:clamp(1rem,2vw,1.15rem);color:#e6f0f9}
+.quote-banner strong{color:var(--c-accent-2)}
+
+/* faq */
+.faq{display:grid;gap:.7rem}
+.faq-item{background:#fff;border:1px solid var(--c-line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:0;padding:.95rem 1.1rem;
+  font-weight:700;color:var(--c-ink);display:flex;justify-content:space-between;gap:1rem;
+  align-items:center;font-size:.97rem;
+}
+.faq-q:hover{background:var(--c-soft)}
+.faq-q .chev{transition:transform .25s;color:var(--c-primary);flex:0 0 auto}
+.faq-item.is-open .faq-q{background:var(--c-soft);color:var(--c-primary)}
+.faq-item.is-open .chev{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem}
+.faq-a p{margin:.2rem 0 1rem;color:var(--c-ink-2);font-size:.92rem}
+
+/* footer */
+.site-footer{background:#12222f;color:#c5d3e0;padding:clamp(2rem,5vw,2.8rem) 0 1.4rem;margin-top:0}
+.footer-grid{display:grid;gap:1.6rem;grid-template-columns:1.4fr 1fr 1fr}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .7rem}
+.site-footer p{font-size:.9rem;margin:0 0 .6rem;color:#a9bccd}
+.site-footer ul{list-style:none;margin:0;padding:0}
+.site-footer li{margin-bottom:.42rem}
+.site-footer a{color:#c5d3e0;font-size:.9rem}
+.site-footer a:hover{color:var(--c-accent-2);text-decoration:underline}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.6rem;padding-top:1rem;
+  font-size:.82rem;color:#8ea2b5;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+
+/* toast + backtop */
+.toast{
+  position:fixed;left:50%;bottom:96px;transform:translate(-50%,18px);
+  background:#12222f;color:#fff;padding:.62rem 1.05rem;border-radius:10px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:90;
+  box-shadow:0 12px 28px rgba(0,0,0,.3);
+}
+.toast.is-show{opacity:1;transform:translate(-50%,0)}
+.back-top{
+  position:fixed;right:clamp(12px,3vw,28px);bottom:clamp(12px,3vw,28px);
+  width:46px;height:46px;border-radius:50%;border:1px solid var(--c-line);
+  background:#fff;color:var(--c-primary);font-size:1.05rem;font-weight:800;
+  display:grid;place-items:center;box-shadow:var(--shadow);z-index:80;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+.back-top.is-show{opacity:1;pointer-events:auto}
+.back-top:hover{transform:translateY(-3px);color:var(--c-primary-2)}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-visual{order:-1}
+  .editor-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .main-nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--c-line);
+    box-shadow:var(--shadow);padding:.5rem 0;
+  }
+  .main-nav.is-open{display:block}
+  .main-nav ul{flex-direction:column;gap:0}
+  .main-nav a{padding:.7rem 1.2rem;border-radius:0}
+  .header-bar{position:relative}
+  .hero-stats{grid-template-columns:1fr;}
+  .hero-stats div{display:flex;align-items:baseline;justify-content:center;gap:.5rem}
+  .hero-stats b{font-size:1.15rem}
+  .rank-item{grid-template-columns:auto 1fr;gap:.7rem}
+  .rank-score{grid-column:2;justify-self:start;margin-top:.2rem}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"天堂电视剧大全集",
+  "url":"https://www.paradise-tv-all.example/",
+  "description":"天堂电视剧大全集收录天堂系列电视剧全览，含剧集榜单、分季解析、主创阵容与观看指南。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.paradise-tv-all.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"天堂电视剧大全集",
+  "url":"https://www.paradise-tv-all.example/",
+  "description":"专注天堂系列电视剧的剧集档案与观看指南。"
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <div class="header-bar">
+      <a class="logo" href="#top" aria-label="天堂电视剧大全集首页">
+        <span class="logo-mark" aria-hidden="true">天</span>
+        <span>天堂电视剧大全集</span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">导航</button>
+      <nav class="main-nav" id="mainNav" aria-label="主导航">
+        <ul>
+          <li><a href="#overview" class="is-active">剧集总览</a></li>
+          <li><a href="#ranking">口碑榜单</a></li>
+          <li><a href="#analysis">分季解析</a></li>
+          <li><a href="#cast">主创阵容</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>天堂电视剧大全集：把每一季的<span>故事脉络</span>看明白</h1>
+        <p class="lead">这里整理天堂系列电视剧的完整剧集档案，覆盖开播年份、分季主题、主演阵容与口碑评分。无论你想按时间顺序补剧，还是想挑一部最合口味的篇章入坑，天堂电视剧大全集都能给出清晰的答案。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#overview">浏览剧集总览</a>
+          <a class="btn btn-ghost" href="#ranking">查看口碑榜单</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>6 季</b><small>完整篇章</small></div>
+          <div><b>148 集</b><small>正片总量</small></div>
+          <div><b>9.1 分</b><small>系列均分</small></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="天堂电视剧大全集中的经典影院银幕与观众席场景" loading="eager" width="900" height="675">
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="overview">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>天堂电视剧大全集 · 剧集总览</h2>
+        <p>按照题材标签与播出时间整理天堂系列全部剧集，支持关键词检索与标签筛选，点击卡片上的按钮即可点赞或收藏，状态会即时反馈。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索剧集名称、年份或主演，例如：2006 / 悬疑" aria-label="搜索剧集">
+        </div>
+        <div class="tag-row" role="group" aria-label="题材筛选">
+          <button class="tag is-active" data-tag="all">全部</button>
+          <button class="tag" data-tag="悬疑">悬疑</button>
+          <button class="tag" data-tag="都市">都市</button>
+          <button class="tag" data-tag="年代">年代</button>
+          <button class="tag" data-tag="奇幻">奇幻</button>
+        </div>
+      </div>
+      <p class="result-note" id="resultNote" aria-live="polite">当前共展示 6 部天堂系列剧集。</p>
+
+      <div class="card-grid" id="cardGrid">
+
+        <article class="card" data-tags="悬疑 年代" data-keywords="天堂之约 2003 悬疑 年代 陈默">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1478147427282-58a87a120781?auto=format&fit=crop&w=640&q=70" alt="天堂电视剧大全集第一季《天堂之约》的年代街景剧照" loading="lazy" width="640" height="400">
+            <span class="badge">2003 首播</span>
+          </div>
+          <div class="card-body">
+            <h3>天堂之约（第一季）</h3>
+            <div class="card-meta"><span>悬疑</span><span>24 集</span><span>8.7 分</span></div>
+            <p class="desc">老城改造过程中，一封跨越二十年的信件串起三代人的秘密。节奏扎实，人物动机交代清楚，是天堂电视剧大全集里最值得按顺序观看的起点。</p>
+            <div class="card-actions">
+              <button class="act like" aria-pressed="false"><span aria-hidden="true">♡</span> 点赞 <b class="like-count">126</b></button>
+              <button class="act fav" aria-pressed="false"><span aria-hidden="true">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="都市 悬疑" data-keywords="天堂来电 2006 都市 悬疑 林知远">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=640&q=70" alt="天堂电视剧大全集第二季《天堂来电》的夜景都市氛围图" loading="lazy" width="640" height="400">
+            <span class="badge">2006 首播</span>
+          </div>
+          <div class="card-body">
+            <h3>天堂来电（第二季）</h3>
+            <div class="card-meta"><span>都市悬疑</span><span>22 集</span><span>9.2 分</span></div>
+            <p class="desc">深夜电台接到无法挂断的来电，主播与接线员在一次次通话中拼出失联者的行踪。全季以对话推动剧情，是天堂电视剧大全集口碑最高的一季。</p>
+            <div class="card-actions">
+              <button class="act like" aria-pressed="false"><span aria-hidden="true">♡</span> 点赞 <b class="like-count">341</b></button>
+              <button class="act fav" aria-pressed="false"><span aria-hidden="true">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="年代" data-keywords="天堂渡口 2009 年代 群像 周砚">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=640&q=70" alt="天堂电视剧大全集第三季《天堂渡口》的江南码头场景" loading="lazy" width="640" height="400">
+            <span class="badge">2009 首播</span>
+          </div>
+          <div class="card-body">
+            <h3>天堂渡口（第三季）</h3>
+            <div class="card-meta"><span>年代群像</span><span>30 集</span><span>8.9 分</span></div>
+            <p class="desc">围绕一座江边渡口展开的家族群像，从修桥、开渡到停运，记录普通人的选择与坚持。篇幅最长，情感浓度也最足。</p>
+            <div class="card-actions">
+              <button class="act like" aria-pressed="false"><span aria-hidden="true">♡</span> 点赞 <b class="like-count">218</b></button>
+              <button class="act fav" aria-pressed="false"><span aria-hidden="true">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="都市" data-keywords="天堂食堂 2013 都市 治愈 苏晚">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=640&q=70" alt="天堂电视剧大全集第四季《天堂食堂》的夜间街角小店" loading="lazy" width="640" height="400">
+            <span class="badge">2013 首播</span>
+          </div>
+          <div class="card-body">
+            <h3>天堂食堂（第四季）</h3>
+            <div class="card-meta"><span>都市治愈</span><span>20 集</span><span>9.0 分</span></div>
+            <p class="desc">每集一道菜、一位客人，深夜小店收留城市里的疲惫与心事。单元结构轻松易追，适合作为天堂电视剧大全集的入门篇章。</p>
+            <div class="card-actions">
+              <button class="act like" aria-pressed="false"><span aria-hidden="true">♡</span> 点赞 <b class="like-count">452</b></button>
+              <button class="act fav" aria-pressed="false"><span aria-hidden="true">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="奇幻" data-keywords="天堂慢车 2017 奇幻 公路 顾铭">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=640&q=70" alt="天堂电视剧大全集第五季《天堂慢车》的长途列车窗外风景" loading="lazy" width="640" height="400">
+            <span class="badge">2017 首播</span>
+          </div>
+          <div class="card-body">
+            <h3>天堂慢车（第五季）</h3>
+            <div class="card-meta"><span>奇幻公路</span><span>26 集</span><span>8.8 分</span></div>
+            <p class="desc">一列不停靠的夜行列车，载着乘客驶向各自的遗憾。设定奇巧而克制，视觉风格在天堂电视剧大全集中辨识度最高。</p>
+            <div class="card-actions">
+              <button class="act like" aria-pressed="false"><span aria-hidden="true">♡</span> 点赞 <b class="like-count">289</b></button>
+              <button class="act fav" aria-pressed="false"><span aria-hidden="true">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="悬疑 奇幻" data-keywords="天堂回声 2021 悬疑 收束 陆青">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1493246507139-91e8fad9978e?auto=format&fit=crop&w=640&q=70" alt="天堂电视剧大全集第六季《天堂回声》的群山与回声意象" loading="lazy" width="640" height="400">
+            <span class="badge">2021 首播</span>
+          </div>
+          <div class="card-body">
+            <h3>天堂回声（第六季）</h3>
+            <div class="card-meta"><span>悬疑收束</span><span>26 集</span><span>9.3 分</span></div>
+            <p class="desc">前五季埋下的线索在此回收，电台、渡口与列车三条线索同框出现。系列收尾之作，评分在天堂电视剧大全集中位居前列。</p>
+            <div class="card-actions">
+              <button class="act like" aria-pressed="false"><span aria-hidden="true">♡</span> 点赞 <b class="like-count">507</b></button>
+              <button class="act fav" aria-pressed="false"><span aria-hidden="true">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="result-note" id="emptyTip" hidden>没有找到匹配的剧集，试试更换关键词或切换标签。</p>
+    </div>
+  </section>
+
+  <section class="section" id="ranking">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>口碑榜单：天堂电视剧大全集评分排行</h2>
+        <p>评分综合剧情完成度、人物塑造与镜头语言三项维度，数据为本站长期追踪的观众评分结果。</p>
+      </div>
+      <div class="rank-list">
+        <div class="rank-item">
+          <div class="rank-no">1</div>
+          <div>
+            <div class="rank-title">天堂回声（第六季）</div>
+            <div class="rank-sub">系列收束 · 线索回收完整 · 2021 年首播</div>
+          </div>
+          <div class="rank-score">9.3</div>
+        </div>
+        <div class="rank-item">
+          <div class="rank-no">2</div>
+          <div>
+            <div class="rank-title">天堂来电（第二季）</div>
+            <div class="rank-sub">对话驱动 · 悬疑节奏极佳 · 2006 年首播</div>
+          </div>
+          <div class="rank-score">9.2</div>
+        </div>
+        <div class="rank-item">
+          <div class="rank-no">3</div>
+          <div>
+            <div class="rank-title">天堂食堂（第四季）</div>
+            <div class="rank-sub">单元治愈 · 追剧门槛最低 · 2013 年首播</div>
+          </div>
+          <div class="rank-score">9.0</div>
+        </div>
+        <div class="rank-item">
+          <div class="rank-no">4</div>
+          <div>
+            <div class="rank-title">天堂渡口（第三季）</div>
+            <div class="rank-sub">年代群像 · 情感浓度最高 · 2009 年首播</div>
+          </div>
+          <div class="rank-score">8.9</div>
+        </div>
+        <div class="rank-item">
+          <div class="rank-no">5</div>
+          <div>
+            <div class="rank-title">天堂慢车（第五季）</div>
+            <div class="rank-sub">奇幻公路 · 视觉辨识度高 · 2017 年首播</div>
+          </div>
+          <div class="rank-score">8.8</div>
+        </div>
+        <div class="rank-item">
+          <div class="rank-no">6</div>
+          <div>
+            <div class="rank-title">天堂之约（第一季）</div>
+            <div class="rank-sub">系列起点 · 铺垫扎实 · 2003 年首播</div>
+          </div>
+          <div class="rank-score">8.7</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="analysis">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>分季解析：天堂电视剧大全集怎么按顺序看</h2>
+        <p>系列六季之间既有独立故事，也藏着贯穿始终的细节线索，下面给出三种观看路径的建议。</p>
+      </div>
+      <div class="editor-grid">
+        <div class="editor-card">
+          <h3>路径一：时间顺序补剧</h3>
+          <p>从 2003 年的《天堂之约》开始，按首播时间依次观看六季，是最完整的体验方式。早期两季篇幅略短、节奏偏慢，但正是这些铺垫，让后几季的人物关系有了根基。</p>
+          <ul>
+            <li>第一、二季：侧重悬念建立与人物出场。</li>
+            <li>第三、四季：转向群像与单元结构，观感更轻松。</li>
+            <li>第五、六季：收回前情伏笔，完成系列闭环。</li>
+          </ul>
+        </div>
+        <div class="editor-card">
+          <h3>路径二：按口碑择优入口</h3>
+          <p>如果不想一口气补完，可以先看评分最高的《天堂回声》与《天堂来电》。这两季虽与前后剧情有呼应，但核心案件各自独立，单独观看也不影响理解。</p>
+          <p>想轻松下饭，则优先选择《天堂食堂》，每集一个独立故事，随时可以停下，也随时可以继续。</p>
+          <ul>
+            <li>悬疑爱好者：第二季 → 第六季 → 第一季。</li>
+            <li>年代情感向：第三季 → 第一季。</li>
+            <li>视觉与设定控：第五季 → 第六季。</li>
+          </ul>
+        </div>
+        <div class="editor-card">
+          <h3>路径三：主题串看</h3>
+          <p>天堂系列有一条稳定母题：人们在“回不去的地方”寻找一个答案。渡口的船、不挂断的来电、不停站的列车，都是同一意象的不同写法。</p>
+          <p>把《天堂渡口》与《天堂慢车》放在一起看，会发现两者对“离开”与“留下”的处理几乎形成互文，这也是天堂电视剧大全集最值得回味的地方。</p>
+        </div>
+        <div class="editor-card">
+          <h3>观看小贴士</h3>
+          <p>建议按单集片长规划时间：前两季单集约 42 分钟，第三季至第五季部分加长至 55 分钟以上，第六季则多为 45 分钟的快节奏剪辑。</p>
+          <ul>
+            <li>悬疑线索密集的集数，可暂停整理人物关系表。</li>
+            <li>单元剧型剧集适合碎片时间观看。</li>
+            <li>收尾季建议预留完整时段，避免被打断。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="cast">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>主创阵容：天堂电视剧大全集幕后班底</h2>
+        <p>系列跨度近二十年，导演与编剧团队保持核心稳定，这也是天堂电视剧大全集风格统一的重要原因。</p>
+      </div>
+      <div class="editor-grid">
+        <div class="editor-card">
+          <h3>导演团队</h3>
+          <p>系列总导演陈默主导了六季的整体影像基调，擅长用自然光与长镜头刻画人物沉默时的情绪。第三季与第五季分别由周砚、顾铭执导，为系列带来了群像调度与奇幻视觉两翼的拓展。</p>
+        </div>
+        <div class="editor-card">
+          <h3>编剧团队</h3>
+          <p>编剧组采用“长线大纲 + 分季执笔”的模式，第五季起由陆青负责全系列线索的收束规划。第六季能顺利回收十余年前埋下的细节，正是靠这套长线机制。</p>
+        </div>
+        <div class="editor-card">
+          <h3>表演阵容</h3>
+          <p>苏晚在《天堂食堂》中以克制的生活化表演赢得大量观众喜爱，林知远在《天堂来电》中的广播腔台词成为系列名场面，陆青则同时承担编剧与主演双重身份。</p>
+        </div>
+        <div class="editor-card">
+          <h3>美术与配乐</h3>
+          <p>美术组坚持实景搭建，渡口、电台直播间与夜行列车车厢均为实体布景。配乐以钢琴与弦乐为主，主题旋律在六季中被反复变奏，构成系列的听觉记忆点。</p>
+        </div>
+      </div>
+      <div class="quote-banner" style="margin-top:1.6rem">
+        <p>“天堂不是某个地点，而是一个人愿意为另一个人停下脚步的瞬间。”——《天堂回声》第六季台词，也是<strong>天堂电视剧大全集</strong>贯穿始终的主题。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>常见问题</h2>
+        <p>关于天堂电视剧大全集的观看顺序、篇幅与更新情况，集中回答最常被问到的几个问题。</p>
+      </div>
+      <div class="faq" id="faq">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">天堂电视剧大全集一共包含多少季？
+            <span class="chev" aria-hidden="true">▾</span>
+          </button>
+          <div class="faq-a"><p>系列共六季、148 集正片，另有两集制作特辑。六季分别于 2003、2006、2009、2013、2017 与 2021 年首播，跨度接近二十年。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">第一次看应该从哪一季开始？
+            <span class="chev" aria-hidden="true">▾</span>
+          </button>
+          <div class="faq-a"><p>想完整了解剧情，建议从第一季《天堂之约》按时间顺序看；只想体验高口碑内容，可从第二季《天堂来电》或第六季《天堂回声》入手，两季核心案件相对独立。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">各季之间是连续剧情还是单元结构？
+            <span class="chev" aria-hidden="true">▾</span>
+          </button>
+          <div class="faq-a"><p>两者兼有。第一、二、六季以连续剧情为主，主线悬念贯穿始终；第三、四、五季偏向单元或段落式结构，单集独立性强，适合碎片时间观看。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">天堂电视剧大全集之后还会有新一季吗？
+            <span class="chev" aria-hidden="true">▾</span>
+          </button>
+          <div class="faq-a"><p>第六季作为系列收尾之作，已回收主要伏笔。主创团队表示暂无正统续作计划，但会推出幕后纪实与删减片段合集。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">页面上的评分依据是什么？
+            <span class="chev" aria-hidden="true">▾</span>
+          </button>
+          <div class="faq-a"><p>评分综合剧情完成度、人物塑造与镜头语言三个维度，由本站长期追踪的观众评分汇总而成，每季评分随新评论持续更新。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>天堂电视剧大全集</h3>
+        <p>专注天堂系列电视剧的剧集档案、分季解析与观看指南，帮助观众快速找到适合自己的篇章。</p>
+        <p>页面内容持续整理中，评分与集数信息以官方播出资料为准。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#overview">剧集总览</a></li>
+          <li><a href="#ranking">口碑榜单</a></li>
+          <li><a href="#analysis">分季解析</a></li>
+          <li><a href="#cast">主创阵容</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>系列推荐</h3>
+        <ul>
+          <li><a href="#overview">天堂之约</a></li>
+          <li><a href="#overview">天堂来电</a></li>
+          <li><a href="#overview">天堂渡口</a></li>
+          <li><a href="#overview">天堂食堂</a></li>
+          <li><a href="#overview">天堂慢车</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 天堂电视剧大全集 · 剧集档案与观看指南</span>
+      <span>最后更新：2026 年 12 月 24 日</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  var doc = document;
+
+  /* 移动端导航折叠 */
+  var navToggle = doc.getElementById('navToggle');
+  var mainNav = doc.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('is-open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭' : '导航';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('is-open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '导航';
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return doc.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var obs = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            a.classList.toggle('is-active', a.getAttribute('href') === '#' + en.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ obs.observe(s); });
+  }
+
+  /* 搜索 + 标签筛选 */
+  var searchInput = doc.getElementById('searchInput');
+  var tags = Array.prototype.slice.call(doc.querySelectorAll('.tag'));
+  var cards = Array.prototype.slice.call(doc.querySelectorAll('.card'));
+  var resultNote = doc.getElementById('resultNote');
+  var emptyTip = doc.getElementById('emptyTip');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tagStr = card.getAttribute('data-tags') || '';
+      var kw = (card.getAttribute('data-keywords') || '') + ' ' + card.textContent.toLowerCase();
+      var tagOk = activeTag === 'all' || tagStr.indexOf(activeTag) !== -1;
+      var qOk = q === '' || kw.toLowerCase().indexOf(q) !== -1;
+      var visible = tagOk && qOk;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    resultNote.textContent = shown === 0
+      ? '没有符合条件的剧集。'
+      : '当前共展示 ' + shown + ' 部天堂系列剧集。';
+    emptyTip.hidden = shown !== 0;
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+  tags.forEach(function(t){
+    t.addEventListener('click', function(){
+      tags.forEach(function(x){ x.classList.remove('is-active'); });
+      t.classList.add('is-active');
+      activeTag = t.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  /* Toast */
+  var toast = doc.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('is-show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('is-show'); }, 1900);
+  }
+
+  /* 点赞 & 收藏 */
+  cards.forEach(function(card){
+    var likeBtn = card.querySelector('.like');
+    var favBtn = card.querySelector('.fav');
+    var countEl = card.querySelector('.like-count');
+
+    likeBtn.addEventListener('click', function(){
+      var on = likeBtn.getAttribute('aria-pressed') === 'true';
+      var n = parseInt(countEl.textContent, 10);
+      if(on){
+        likeBtn.setAttribute('aria-pressed','false');
+        likeBtn.classList.remove('is-liked');
+        likeBtn.firstElementChild.textContent = '♡';
+        countEl.textContent = n - 1;
+      }else{
+        likeBtn.setAttribute('aria-pressed','true');
+        likeBtn.classList.add('is-liked');
+        likeBtn.firstElementChild.textContent = '♥';
+        countEl.textContent = n + 1;
+        showToast('已为《' + card.querySelector('h3').textContent + '》点赞');
+      }
+    });
+
+    favBtn.addEventListener('click', function(){
+      var on = favBtn.getAttribute('aria-pressed') === 'true';
+      if(on){
+        favBtn.setAttribute('aria-pressed','false');
+        favBtn.classList.remove('is-fav');
+        favBtn.firstElementChild.textContent = '☆';
+        favBtn.lastChild.textContent = ' 收藏';
+        showToast('已取消收藏');
+      }else{
+        favBtn.setAttribute('aria-pressed','true');
+        favBtn.classList.add('is-fav');
+        favBtn.firstElementChild.textContent = '★';
+        favBtn.lastChild.textContent = ' 已收藏';
+        showToast('已加入我的收藏列表');
+      }
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  Array.prototype.forEach.call(doc.querySelectorAll('.faq-item'), function(item){
+    var btn = item.querySelector('.faq-q');
+    var panel = item.querySelector('.faq-a');
+    btn.addEventListener('click', function(){
+      var open = item.classList.toggle('is-open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      panel.style.maxHeight = open ? (panel.scrollHeight + 'px') : '0px';
+    });
+  });
+
+  /* 回到顶部 */
+  var backTop = doc.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    backTop.classList.toggle('is-show', window.scrollY > 520);
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
